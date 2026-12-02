@@ -1,0 +1,7 @@
+# Bloqueia o acesso direto ao arquivo de dados pelo navegador
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>

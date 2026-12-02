@@ -1,0 +1,30 @@
+# ==========================================================
+# Evita cache de arquivos que precisam refletir alterações
+# imediatamente no site.
+# Coloque este arquivo na RAIZ do projeto.
+# ==========================================================
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(?:css|js|json)$">
+        Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 0 seconds"
+    ExpiresByType application/javascript "access plus 0 seconds"
+    ExpiresByType text/javascript "access plus 0 seconds"
+    ExpiresByType application/json "access plus 0 seconds"
+</IfModule>
+
+# Evita cache de páginas PHP quando o servidor permitir
+<FilesMatch "\.php$">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </IfModule>
+</FilesMatch>

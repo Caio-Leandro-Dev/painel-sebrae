@@ -1,0 +1,179 @@
+{
+    "campaign": {
+        "org": "Sebrae Maranhão",
+        "series_name": "Histórias de Quem Atende",
+        "edition": "9ª Edição",
+        "title": "Missão Maranhão",
+        "end_date": "2026-09-11T23:00:00",
+        "last_update": "2026-09-14T08:00:00",
+        "next_update": "",
+        "podium_teaser": false,
+        "logo_url": "https://i.imgur.com/WtlrXFz.png"
+    },
+    "meta": {
+        "goal_total": 150
+    },
+    "categories": [
+        {
+            "name": "Agentes",
+            "current": 72,
+            "target": 25
+        },
+        {
+            "name": "Perrengues de Quem Atende",
+            "current": 35,
+            "target": 25
+        },
+        {
+            "name": "Rede Parceira",
+            "current": 32,
+            "target": 25
+        },
+        {
+            "name": "Rede Própria - Atendimento ao Cliente",
+            "current": 70,
+            "target": 25
+        },
+        {
+            "name": "Rede Própria - Atendimento a Projetos",
+            "current": 22,
+            "target": 25
+        },
+        {
+            "name": "Rede Própria - Educação Empreendedora",
+            "current": 3,
+            "target": 25
+        }
+    ],
+    "ranking": [
+        {
+            "name": "Regional Açailândia",
+            "current": 35,
+            "target": 9
+        },
+        {
+            "name": "Regional Bacabal",
+            "current": 6,
+            "target": 13
+        },
+        {
+            "name": "Regional Balsas",
+            "current": 6,
+            "target": 10
+        },
+        {
+            "name": "Regional Caxias",
+            "current": 38,
+            "target": 12
+        },
+        {
+            "name": "Regional Chapadinha",
+            "current": 22,
+            "target": 14
+        },
+        {
+            "name": "Regional Grajaú",
+            "current": 18,
+            "target": 9
+        },
+        {
+            "name": "Regional Imperatriz",
+            "current": 28,
+            "target": 14
+        },
+        {
+            "name": "Regional Lençóis Munim",
+            "current": 10,
+            "target": 13
+        },
+        {
+            "name": "Regional Pinheiro",
+            "current": 13,
+            "target": 16
+        },
+        {
+            "name": "Regional Presidente Dutra",
+            "current": 9,
+            "target": 14
+        },
+        {
+            "name": "Regional Santa Inês",
+            "current": 32,
+            "target": 14
+        },
+        {
+            "name": "Regional São Luís",
+            "current": 17,
+            "target": 11
+        }
+    ],
+    "highlights": {
+        "unidade_destaque": {
+            "title": "Regional Caxias",
+            "desc": "+11 histórias nas últimas horas!"
+        },
+        "maior_evolucao": {
+            "title": "Regional Chapadinha",
+            "desc": "+5 histórias nos últimos dias!"
+        },
+        "meta_batida": {
+            "title": "Regional Açailândia",
+            "desc": "Meta batida em 24/08"
+        },
+        "historia_semana": {
+            "quote": "“Participar do HDQA 2025 foi uma experiência extraordinária e a confirmação do impacto positivo das consultorias online. Toda a expertise adquirida me tornou uma multiplicadora de conhecimentos, pronta para transformar mais negócios através da excelência. O Histórias é uma grande vitrine do atendimento Sebrae ao empreendedor brasileiro.”",
+            "author": "Emanuelle Santana",
+            "role": "CNR (Central Nacional de Relacionamento)",
+            "unit": "CNR/BA"
+        }
+    },
+    "cta": {
+        "heading": "Registre sua história",
+        "text": "Cada história cadastrada aproxima o Maranhão de superar a meta e reconhece o trabalho de quem transforma atendimento em impacto real.",
+        "button_text": "Cadastrar minha história",
+        "button_url": "https://sebrae.com.br/historiasdequematende",
+        "tagline": "Toda HISTÓRIA conta",
+        "qr_code_url": "https://i.imgur.com/WtGj0TK.png"
+    },
+    "popup": {
+        "popup_ativo": false,
+        "unidades_selecionadas": [
+            {
+                "id": "unidade-0ddffc369403",
+                "nome": "Regional Açailândia",
+                "mensagem": "Parabéns, vocês alcançaram 100% da meta!"
+            },
+            {
+                "id": "unidade-a66f37ec98e9",
+                "nome": "Regional Caxias",
+                "mensagem": "Parabéns, vocês alcançaram 100% da meta!"
+            },
+            {
+                "id": "unidade-99b1f25862fb",
+                "nome": "Regional Chapadinha",
+                "mensagem": "Parabéns, vocês alcançaram 100% da meta!"
+            },
+            {
+                "id": "unidade-8a87bb8abfcf",
+                "nome": "Regional Grajaú",
+                "mensagem": "Parabéns, vocês alcançaram 100% da meta!"
+            },
+            {
+                "id": "unidade-9efcfac9e258",
+                "nome": "Regional Imperatriz",
+                "mensagem": "Parabéns, vocês alcançaram 100% da meta!"
+            },
+            {
+                "id": "unidade-06f68645b275",
+                "nome": "Regional Santa Inês",
+                "mensagem": "Parabéns, vocês alcançaram 100% da meta!"
+            },
+            {
+                "id": "unidade-93aeea7c70bb",
+                "nome": "Regional São Luís",
+                "mensagem": "Parabéns, vocês alcançaram 100% da meta!"
+            }
+        ],
+        "atualizado_em": "2026-09-13 11:45:23"
+    }
+}
